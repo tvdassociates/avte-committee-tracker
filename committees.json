@@ -2,7 +2,7 @@
   "meta": {
     "organization": "Association of Veterinary Technician Educators (AVTE)",
     "managedBy": "TVD Associates",
-    "lastUpdated": "2026-11-29",
+    "lastUpdated": "2026-12-18",
     "version": "1.0",
     "note": "Live, auto-deployed via GitHub. Update via Avery."
   },
@@ -207,25 +207,6 @@
       ]
     },
     {
-      "id": "cvtea-standards-series",
-      "name": "AVTE Standards Series (CVTEA Webinar Program)",
-      "type": "forming",
-      "status": "forming",
-      "chair": "Karla Lombana (Co-Chair), partner TBD",
-      "tvdLead": "TBD",
-      "lastMeeting": null,
-      "nextMeeting": null,
-      "currentFocus": "Restarting conversations in late August to push the program forward",
-      "notes": "11-month virtual webinar series, September to July, one session per CVTEA Accreditation Standard. Board approved. Karla Lombana has agreed to co-chair. The concept is in place but needs a push. Conversations are restarting in late August to move it forward. Feeds into Resource Exchange discussion threads.",
-      "nextSteps": "Restart the working conversations in late August. Recruit a co-chair partner to join Karla Lombana. Recruit presenters for Standards 1 to 4. Set up Resource Exchange threads.",
-      "boardActionRequired": false,
-      "tags": [
-        "accreditation",
-        "professional development",
-        "new program"
-      ]
-    },
-    {
       "id": "career-center",
       "name": "Career Center",
       "type": "project",
@@ -241,42 +222,6 @@
       "tags": [
         "career services",
         "platform migration"
-      ]
-    },
-    {
-      "id": "merchandise",
-      "name": "Merchandise",
-      "type": "project",
-      "status": "project",
-      "chair": "Todd",
-      "tvdLead": "Todd",
-      "lastMeeting": null,
-      "nextMeeting": null,
-      "currentFocus": "Transition to new online store",
-      "notes": "Transitioning AVTE branded merchandise to a new online store platform.",
-      "nextSteps": "Complete platform transition and relaunch store.",
-      "boardActionRequired": false,
-      "tags": [
-        "merchandise",
-        "revenue"
-      ]
-    },
-    {
-      "id": "vtides",
-      "name": "VT Inclusion, Diversity, Equity & Success (VTIDES)",
-      "type": "project",
-      "status": "project",
-      "chair": "Todd",
-      "tvdLead": "Todd",
-      "lastMeeting": null,
-      "nextMeeting": null,
-      "currentFocus": "Managing grants",
-      "notes": "Active grant management. Ongoing initiative, not a formal committee.",
-      "nextSteps": "Continue grant management and reporting.",
-      "boardActionRequired": false,
-      "tags": [
-        "DEI",
-        "grants"
       ]
     },
     {
